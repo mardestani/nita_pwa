@@ -1,0 +1,30 @@
+
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>نیتا - فال‌گیری چندلایه</title>
+  <link rel="manifest" href="manifest.json" />
+  <link rel="stylesheet" href="styles.css" />
+  <meta name="theme-color" content="#000000" />
+</head>
+<body>
+  <div class="container">
+    <h1>نیتا</h1>
+    <p>انتخاب نوع فال:</p>
+    <select id="falType">
+      <option value="hafez">فال حافظ</option>
+      <option value="fourLayer">فال ۴ لایه</option>
+    </select>
+    <div id="birthInputs" style="display:none;">
+      <input type="number" id="day" placeholder="روز" min="1" max="31">
+      <input type="number" id="month" placeholder="ماه" min="1" max="12">
+      <input type="number" id="year" placeholder="سال" min="1300" max="1500">
+    </div>
+    <button id="btnBismillah">بسم‌الله</button>
+    <div id="result"></div>
+  </div>
+  <script src="app.js"></script>
+</body>
+</html>

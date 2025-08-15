@@ -1,0 +1,6 @@
+
+body { font-family: sans-serif; background: #111; color: #fff; margin:0; padding:0; }
+.container { max-width: 400px; margin: auto; padding: 20px; }
+button { padding: 10px 20px; font-size: 16px; margin-top: 10px; cursor: pointer; }
+select, input { padding: 5px; margin-top: 5px; width: 100%; box-sizing: border-box; }
+#result { margin-top: 20px; background: #222; padding: 10px; border-radius: 8px; }
